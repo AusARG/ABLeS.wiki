@@ -1,5 +1,9 @@
 **AUTHORS:** Hardip Patel, Renzo Balboa, Tim McInerney with the help of NCI Staff and other collaborators.
 
+Other pages to create:
+
+- FAQ page for general questions
+
 
 ### Generating SSH key:
 1. Check if you have `.ssh/id_rsa.pub` file available on your computer by typing in `cat ~/.ssh/id_rsa.pub` in the Terminal.
