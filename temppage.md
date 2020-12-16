@@ -1,9 +1,10 @@
 **AUTHORS:** Hardip Patel, Renzo Balboa, Tim McInerney with the help of NCI Staff and other collaborators.
 
-Other pages to create:
+Other pages to create: 
 
 - FAQ page for general questions
 
+This is a temppage for a reason. I think we can use it to get all the ideas in one place and then organise it as per the requirements into separate pages based on themes or topics.
 
 ### Generating SSH key:
 1. Check if you have `.ssh/id_rsa.pub` file available on your computer by typing in `cat ~/.ssh/id_rsa.pub` in the Terminal.
