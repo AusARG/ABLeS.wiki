@@ -23,6 +23,14 @@ This is a temppage for a reason. I think we can use it to get all the ideas in o
 1. Paste you SSH Key in a new line followed by 'Ctrl+X' to exit and 'Y' to save changes.
 1. This will make sure that you don't have to type in your password and when you want to login in to Gadi.
 
+...**alternatively**
+
+use the `ssh-copy-id` command to copy your ssh key to Gadi. For the example above, the command will look like this:
+
+`ssh-copy-id -i ~/.ssh/id_rsa.pub nci_username@gadi.nci.org.au`
+
+you will be prompted for your password to complete the process
+
 ### Modifying your `~/.ssh/config` file for quick login
 
 Run `nano ~/.ssh/config` command in terminal to open the file and add the following:
