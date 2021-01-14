@@ -165,16 +165,11 @@ BiocManager::install(c("package1","package2"), version="3.8") ##In R env
 ```
 
 ### Installing PYTHON packages
-[From the NCI FAQs](https://opus.nci.org.au/display/Help/Python)
-```
-module load python/2.7.11
-module load python/2.7.11-matplotlib
-pip install -v --no-binary :all: --user package-name
 
-#If this does not work, try adding information regarding installation path after loading the python software version required:
-#e.g.
-module load python/2.7.13
-pip install --install-option="--prefix=/g/data/xl04/apps/binaries/svtyper/0.6.1" git+https://github.com/hall-lab/svtyper.git
+```
+module load pythonpackages/3.7.4
+pip3 install biopython --prefix=/g/data/xl04/apps/binaries/pythonpackages/3.7.4 
 ```
 
+Further help with python packages can be found at [the NCI FAQs](https://opus.nci.org.au/display/Help/Python)
 
