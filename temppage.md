@@ -104,11 +104,8 @@ dirsetup () {
   mkdir -p $newdir;
   chmod -R g+s $newdir;
   chmod -R g+rwx $newdir;
-  chmod -R o-rw $newdir;
   setfacl -R -m g::rwx $newdir;
-  setfacl -R -m o::--- $newdir;
   setfacl -dR -m g::rwx $newdir;
-  setfacl -dR -m o::--- $newdir;
 }
 dirsetup mynewshareddirectory
 ```
