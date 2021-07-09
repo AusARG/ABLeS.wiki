@@ -15,7 +15,7 @@ The `clean` directory mirrors the structure of `raw` and can be used to store pr
 
 This is an example of the complete structure.
 
-
+![BPA directory structure](https://github.com/AusARG/ABLeS/blob/main/images/dir_structure.png)
 
 A template directory structure has been created to simplify this directory setup. All you need to do is navigate to `/g/data/xl04/bpadata` and type 
 
